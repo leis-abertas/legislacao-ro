@@ -4,15 +4,15 @@ uf: "RO"
 municipio: "NOVA BRASILÂNDIA D'OESTE"
 tipo: "Lei Ordinária"
 numero: "2105"
-data: ""
+data: 2026-10-15
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "43A9C22B"
@@ -39,17 +39,12 @@ trezentos e trinta e sete mil, cento e vinte e oito reais e quarenta e dois
 centavos),  para  atender  a  Secretaria  Municipal  de  Obras  e  Serviços
 Públicos.
 SUPLEMENTAÇÃO
-–
-Unidade: 02.007    Secretaria Municipal de Obras
+Unidade: 02.007 – Secretaria Municipal de Obras
 Função 26 - Transporte
-–
-Sub-Função 782    Transporte Rodoviário
-–
-Programa 0013    Minha Cidade
-–
-Projeto/Atividade 1.062    Convenio Recuperação de Estradas Vicinais
-–
-Elemento   de   Despesa:   33.90.30.00.00       Material   de   Consumo
+Sub-Função 782 – Transporte Rodoviário
+Programa 0013 – Minha Cidade
+Projeto/Atividade 1.062 – Convenio Recuperação de Estradas Vicinais
+Elemento   de   Despesa:   33.90.30.00.00  –   Material   de   Consumo
 R$1.337.128,42
 Total....................R$1.337.128,42
 ARTIGO 2º - Para cobertura do crédito aberto no artigo anterior serão
@@ -59,25 +54,18 @@ R$1.337.128,42  (Um  milhão,  trezentos  e  trinta  e  sete  mil,  cento  e
 vinte e oito reais e quarenta e dois centavos), para atender a Secretaria
 Municipal de Obras e Serviços Públicos.
 ANULAÇÃO
-–
-Unidade: 02.007    Secretaria Municipal de Obras
+Unidade: 02.007 – Secretaria Municipal de Obras
 Função 26 - Transporte
-–
-Sub-Função 782    Transporte Rodoviário
-–
-Programa 0013    Minha Cidade
-–
-Projeto/Atividade 1.062    Convenio Recuperação de Estradas Vicinais
-–
-Elemento de Despesa: 33.90.39.00.00    Outros Serviços de Terceiros
-–
-P.J. R$1.337.128,42
+Sub-Função 782 – Transporte Rodoviário
+Programa 0013 – Minha Cidade
+Projeto/Atividade 1.062 – Convenio Recuperação de Estradas Vicinais
+Elemento de Despesa: 33.90.39.00.00 – Outros Serviços de Terceiros
+– P.J. R$1.337.128,42
 Total....................... R$1.337.128,42
 ARTIGO  3º-  Esta  Lei  entrará  em  vigor  na  data  de  sua  publicação,
 revogadas as disposições em contrário.
 
-15 de outubro de 2026.
-Nova Brasilândia D’Oeste/RO,
+Nova Brasilândia D’Oeste/RO, 15 de outubro de 2026.
 CLODOALDO ALVES PEDROSO
 Prefeito Municipal
 Publicado por:

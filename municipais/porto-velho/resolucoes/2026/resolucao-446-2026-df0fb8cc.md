@@ -9,15 +9,15 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "DF0FB8CC"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # RESOLUÇÃO Nº 446 DE 14 DE OUTUBRO DE 2026
 
@@ -28,8 +28,7 @@ articulação para a entrega de cestas básicas e água e
 estabelece ressalvas à aplicação da Resolução CMAS
 nº 109/2014.
 O  CONSELHO  MUNICIPAL  DE  ASSISTÊNCIA  SOCIAL  DE
-—
-PORTO VELHO      CMAS, no uso das atribuições conferidas pela
+PORTO VELHO — CMAS, no uso das atribuições conferidas pela
 Lei Complementar Municipal nº 413, de 30 de março de 2011, por seu
 Regimento Interno aprovado pela Resolução CMAS nº 372, de 27 de
 maio  de  2025  e  conforme  deliberação  na  reunião  extraordinária
@@ -49,8 +48,7 @@ de  2012,  relativo  às  competências  municipais  de  proteção  e  defesa
 civil;
 CONSIDERANDO o art. 5º, § 2º, da Lei Complementar Municipal nº
 1.000, de 7 de janeiro de 2025, na redação vigente, e as atribuições da
-—
-Superintendência Municipal de Proteção e Defesa Civil      SMPDC;
+Superintendência Municipal de Proteção e Defesa Civil — SMPDC;
 CONSIDERANDO a necessidade de superar as restrições de acesso
 previstas na Resolução CMAS nº 109, de 10 de março de 2014, diante
 de  impactos  de  desastres,  inclusive  isolamento  territorial  e  falta  de
@@ -69,12 +67,9 @@ CAPÍTULO I
 DA ABRANGÊNCIA E DOS CRITÉRIOS DE ACESSO
 Art.  2º  O  regime  previsto  nesta  Resolução  aplica-se  às  seguintes
 hipóteses:
-–
-I    estado de calamidade pública decretado em razão de desastre;
-–
-II    situação de emergência decretada em razão de desastre; ou
-–
-III    evento adverso cujos impactos sobre as condições de vida sejam
+I – estado de calamidade pública decretado em razão de desastre;
+II – situação de emergência decretada em razão de desastre; ou
+III – evento adverso cujos impactos sobre as condições de vida sejam
 comprovados por relatório técnico territorial elaborado pela SMPDC
 em articulação com a SEMIAS, ainda que sua dimensão não justifique
 a decretação de situação de emergência ou de calamidade pública.
@@ -95,21 +90,16 @@ povos  e  comunidades  tradicionais  e  às   áreas  de  difícil   acesso,
 inclusive no Alto, Médio e Baixo Madeira.
 Art.  4º  A  necessidade  de  atendimento  será  reconhecida  quando
 houver relação entre o evento e uma ou mais das seguintes condições:
-–
-I     isolamento  territorial, interrupção ou grave restrição de rotas  de
+I –  isolamento  territorial, interrupção ou grave restrição de rotas  de
 acesso, transporte ou abastecimento;
-–
-II       falta,  insuficiência  ou  impossibilidade  de  acesso  efetivo  a
+II  –  falta,  insuficiência  ou  impossibilidade  de  acesso  efetivo  a
 alimentos ou água potável;
-–
-III       inundação  ou  comprometimento  da  moradia,  deslocamento
+III  –  inundação  ou  comprometimento  da  moradia,  deslocamento
 temporário ou perda de bens indispensáveis à vida cotidiana;
 
-–
-IV     perda ou interrupção da produção, da pesca, do trabalho ou de
+IV – perda ou interrupção da produção, da pesca, do trabalho ou de
 outros meios de subsistência; ou
-–
-V     outra  situação  tecnicamente  demonstrada  que  gere  necessidade
+V –  outra  situação  tecnicamente  demonstrada  que  gere  necessidade
 emergencial de proteção vinculada ao evento.
 Parágrafo  único.  A  avaliação  considerará  as  condições  reais  de
 acesso   e   resposta   da   família,   além   das   perdas,   das   despesas
@@ -131,20 +121,15 @@ articulação  com  a  SEMIAS,  constituirá  meio  de  comprovação  do
 evento, de seus impactos e das necessidades emergenciais, inclusive
 para  o  atendimento  sem  decretação,  na  hipótese  prevista  no  art.  2º,
 inciso III, e conterá, conforme as informações disponíveis:
-–
-I     identificação  do  evento, período  de ocorrência  e  delimitação  do
+I –  identificação  do  evento, período  de ocorrência  e  delimitação  do
 território atingido;
-–
-II    descrição dos impactos sobre acesso, abastecimento, moradia ou
+II – descrição dos impactos sobre acesso, abastecimento, moradia ou
 meios de subsistência;
-–
-III      identificação  das  famílias  ou  grupos  atingidos,  distinguindo
+III  –  identificação  das  famílias  ou  grupos  atingidos,  distinguindo
 estimativas iniciais da relação nominal de atendimento;
-–
-IV     indicação  dos  itens  necessários,  justificativa  dos  quantitativos,
+IV –  indicação  dos  itens  necessários,  justificativa  dos  quantitativos,
 urgência, condições de acesso e necessidade de reavaliação; e
-–
-V    data, responsável pelo registro e meios de verificação utilizados.
+V – data, responsável pelo registro e meios de verificação utilizados.
 §  1º  O  relatório  poderá  abranger  uma  comunidade  ou  conjunto  de
 famílias,  acompanhado  dos  registros  necessários  à  identificação  das
 pessoas   atendidas,   sem   exigir   laudo   individual   para   comprovar
@@ -281,10 +266,8 @@ Parágrafo único. A referida garantia não exime o gestor público da
 aplicação  de  critérios  objetivos  e  transparentes,  deliberados  pelo
 Conselho Municipal de Assistência Social.
 Art. 15. A oferta de benefícios eventuais observará a Lei Federal nº
-—
-13.709, de 14 de agosto de 2018      Lei Geral de Proteção de Dados
-—
-Pessoais   (LGPD)          e   a   regulamentação   municipal   aplicável,
+13.709, de 14 de agosto de 2018 — Lei Geral de Proteção de Dados
+Pessoais   (LGPD)  —   e   a   regulamentação   municipal   aplicável,
 especialmente  quanto  à  coleta,  ao  uso,  ao  compartilhamento  e  à
 proteção dos dados dos beneficiários, vedada sua exposição indevida.
 CAPÍTULO IV
@@ -308,16 +291,12 @@ alternativos  previstos  para  a  operação,  preservadas  as  competências
 decisórias e o atendimento urgente por meios legalmente disponíveis.
 Art.  17.  O  atendimento  manterá  registros  vinculados  da  decisão, da
 movimentação de estoque e da entrega, suficientes para identificar:
-–
-I     evento,  localidade,  família  ou  grupo  destinatário  e  necessidade
+I –  evento,  localidade,  família  ou  grupo  destinatário  e  necessidade
 atendida;
-–
-II    itens, quantidades, origem e data de saída e de entrega;
-–
-III       unidade  responsável   pela   concessão,   quando   se  tratar   de
+II – itens, quantidades, origem e data de saída e de entrega;
+III  –   unidade  responsável   pela   concessão,   quando   se  tratar   de
 benefício eventual do SUAS, e agentes responsáveis pela execução; e
-–
-IV    recebimento, ocorrências da operação e eventual necessidade de
+IV – recebimento, ocorrências da operação e eventual necessidade de
 complementação.
 § 1º Os registros poderão ser produzidos em papel ou meio eletrônico,
 inclusive  sem  conexão  à  internet,  com  posterior  consolidação  e
@@ -351,8 +330,7 @@ suprimento  e  priorização  por  urgência,  sem  restabelecer  o  teto  de
 renda como critério eliminatório.
 Art.   20.   O   compartilhamento   de   informações   entre   os   órgãos
 envolvidos observará a Lei Federal nº 13.709, de 14 de agosto de 2018
-—                        —,
-Lei Geral de Proteção de Dados Pessoais (LGPD)       limitando a
+— Lei Geral de Proteção de Dados Pessoais (LGPD) —, limitando a
 coleta, o acesso, o uso, o compartilhamento, a guarda e a divulgação
 de  dados  pessoais  ao  estritamente  necessário  para  a  finalidade  do
 atendimento, com acesso restrito aos agentes autorizados e divulgação
@@ -383,20 +361,16 @@ Art. 23. Exclusivamente nas hipóteses e para as provisões abrangidas
 por esta Resolução, aplicam-se os seguintes critérios específicos em
 relação ao Anexo Único da Resolução CMAS nº 109, de 10 de março
 de 2014:
-–
-I     não  será aplicado o limite de renda familiar per capita igual  ou
+I –  não  será aplicado o limite de renda familiar per capita igual  ou
 inferior a ¼ do salário mínimo previsto no art. 1º, § 1º, e no art. 4º da
 norma anterior;
-–
-II     a remissão constante do art. 5º, caput, da norma anterior ao seu
+II – a remissão constante do art. 5º, caput, da norma anterior ao seu
 art. 4º não autoriza a aplicação do limite de renda afastado pelo inciso
 I deste artigo;
-–
-III    as exigências documentais previstas no art. 2º, parágrafo único, e
+III – as exigências documentais previstas no art. 2º, parágrafo único, e
 no art. 4º da norma anterior observarão as formas simplificadas e as
 dispensas previstas nos arts. 6º a 8º desta Resolução; e
-–
-IV    o prazo de seis meses consecutivos previsto no art. 5º, parágrafo
+IV – o prazo de seis meses consecutivos previsto no art. 5º, parágrafo
 único,  da  norma  anterior  não  impedirá  a  renovação  do  atendimento
 nos termos do art. 10 desta Resolução, mediante reavaliação técnica
 fundamentada.
@@ -411,11 +385,9 @@ que for compatível com esta Resolução.
 será interpretada como obrigatoriedade de sua presença física em cada
 entrega executada pela SMPDC.
 Art.   24.   Esta   Resolução   deverá   ser   submetida   à   análise   da
-–
-Procuradoria-Geral  do  Município      PGM,  especialmente  quanto  à
+Procuradoria-Geral  do  Município  –  PGM,  especialmente  quanto  à
 competência normativa do Conselho Municipal de Assistência Social
-–
-CMAS,  à  definição  dos  critérios  locais  para  a  concessão  dos
+–  CMAS,  à  definição  dos  critérios  locais  para  a  concessão  dos
 benefícios eventuais e à compatibilidade com a legislação municipal
 vigente, inclusive com a Resolução CMAS nº 109/2014 e a Resolução
 CMAS nº 392/2025.
@@ -425,7 +397,6 @@ eventualmente  recomendados,  a  matéria  deverá  retornar  ao  CMAS
 para as providências cabíveis.
 Art. 25. Esta Resolução entra em vigor na data de sua publicação.
 WALDEMARINA GALVÃO LOPES
-–
-Presidente do Conselho Municipal de Assistência Social    CMAS
+Presidente do Conselho Municipal de Assistência Social – CMAS
 Publicado por:
 Fernanda Santos Julio

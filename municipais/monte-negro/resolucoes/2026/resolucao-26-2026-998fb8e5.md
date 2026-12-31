@@ -9,49 +9,43 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "998FB8E5"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # RESOLUÇÃO Nº 26/2026, DE 14 DE OUTUBRO DE 2026.
 
 RESOLUÇÃO Nº 26/2026, DE 14 DE OUTUBRO DE 2026.
 CONSELHO  MUNICIPAL  DOS  DIREITOS  DA  CRIANÇA  E
-–
-DO ADOLESCENTE    CMDCA
+DO ADOLESCENTE – CMDCA
 RESOLUÇÃO Nº 26/2026, DE 14 DE OUTUBRO DE 2026.
 Dispõe sobre a aprovação da aplicação dos recursos
 financeiros   recebidos   pelo   Fundo   Municipal   dos
-–
-Direitos  da  Criança  e  do  Adolescente      FIA,  no
+Direitos  da  Criança  e  do  Adolescente  –  FIA,  no
 exercício de 2026, e dá outras providências.
 O CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO
-–
-ADOLESCENTE    CMDCA, do Município de Monte Negro, Estado
+ADOLESCENTE – CMDCA, do Município de Monte Negro, Estado
 de  Rondônia, no  uso  de  suas  atribuições  legais,  conferidas  pela Lei
 Municipal  nº  403,  de  14  de  setembro  de  2011,  e  suas  alterações,  e
 demais normas aplicáveis;
 CONSIDERANDO   o   disposto   no   Estatuto   da   Criança   e   do
-–
-Adolescente     ECA,  Lei Federal nº 8.069, de 13 de julho de 1990,
+Adolescente –  ECA,  Lei Federal nº 8.069, de 13 de julho de 1990,
 especialmente quanto à proteção integral e à garantia dos direitos da
 criança e do adolescente;
 CONSIDERANDO    o    recebimento    de    recursos    financeiros
 provenientes de destinações do Imposto de Renda da Pessoa Física,
 vinculados   ao   Fundo   Municipal   dos   Direitos   da   Criança   e   do
-–
-Adolescente      FIA,  no  valor  de  R$  25.853,70  (vinte  e  cinco  mil,
+Adolescente –  FIA,  no  valor  de  R$  25.853,70  (vinte  e  cinco  mil,
 oitocentos e cinquenta e três reais e setenta centavos), creditados em
 31 de julho de 2026;
 CONSIDERANDO o Ofício encaminhado pela Secretaria Municipal
-–
-de  Gestão  em  Desenvolvimento  Social      SEMDES,  solicitando  a
+de  Gestão  em  Desenvolvimento  Social  –  SEMDES,  solicitando  a
 inclusão em pauta e a deliberação acerca da aplicação dos recursos do
 FIA ainda no exercício financeiro de 2026;
 CONSIDERANDO  a  necessidade  de  planejamento,  transparência,
@@ -67,8 +61,7 @@ em reunião ordinária no dia 13de outubro de 2026, conforme registro
 em ata;
 RESOLVE:
 Art.  1º  Aprovar  a  aplicação  dos  recursos  financeiros  recebidos pelo
-–
-Fundo Municipal dos Direitos da Criança e do Adolescente    FIA, no
+Fundo Municipal dos Direitos da Criança e do Adolescente – FIA, no
 valor de R$ 25.853,70 (vinte e cinco mil, oitocentos e cinquenta e três
 reais e setenta centavos), no exercício financeiro de 2026, observadas
 as  finalidades  legais  do  Fundo,  a  disponibilidade  orçamentária  e
@@ -80,12 +73,9 @@ e atividades  voltadas à promoção, proteção  e defesa dos direitos da
 criança e do adolescente.
 1º  Poderão  ser   avaliadas,   conforme  planejamento   e  justificativa
 técnica, despesas classificadas nos seguintes elementos:
-–                 –           –
-I    3.3.90.14.00    Diárias    Civil;
-–                 –                        –
-II    3.3.90.39.00    Outros Serviços de Terceiros    Pessoa Jurídica;
-–                 –
-III    3.3.90.30.00    Material de Consumo.
+I – 3.3.90.14.00 – Diárias – Civil;
+II – 3.3.90.39.00 – Outros Serviços de Terceiros – Pessoa Jurídica;
+III – 3.3.90.30.00 – Material de Consumo.
 2º As despesas previstas neste artigo poderão contemplar atividades,
 reuniões,   capacitações,   eventos  e,   quando  legalmente   cabível,   a
 organização da Conferência Municipal dos Direitos da Criança e do
@@ -96,8 +86,7 @@ orçamentárias,    financeiras    e    administrativas    necessárias,    da
 observância da legislação vigente e da comprovação de sua vinculação
 às finalidades do Fundo.
 Art. 3º A Secretaria Municipal de Gestão em Desenvolvimento Social
-–
-SEMDES    deverá    encaminhar    à    Secretaria    Municipal    de
+–    SEMDES    deverá    encaminhar    à    Secretaria    Municipal    de
 Planejamento   a   documentação   necessária   para   a   adoção   das
 providências relativas à inclusão dos  recursos no orçamento  vigente
 de 2026, bem como à criação e/ou adequação das respectivas fichas e
@@ -116,8 +105,7 @@ Art. 6º Esta Resolução entra em vigor na data de sua publicação.
 Monte Negro/RO, 14 de outubro de 2026.
 FAEDRA PROÊZA DE PAULA
 Presidente  do  Conselho  Municipal  dos  Direitos  da  Criança  e  do
-–
-Adolescente    CMDCA
+Adolescente – CMDCA
 Decreto Nº 4675, de 21 de Julho de 2026
 Publicado por:
 Schirle Mariani Marques

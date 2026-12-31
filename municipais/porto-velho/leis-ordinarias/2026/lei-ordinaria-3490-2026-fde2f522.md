@@ -9,10 +9,10 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "FDE2F522"
@@ -30,8 +30,7 @@ violência    doméstica    e    familiar    do    direito    à
 preferência  para  matrícula  e  transferência  de  seus
 filhos ou de crianças e adolescentes sob a sua guarda
 nas escolas da rede pública de ensino do Município
-Porto Velho e estabelece medidas de proteção. ”
-de
+de Porto Velho e estabelece medidas de proteção. ”
 FAÇO   SABER   que   a   CÂMARA   MUNICIPAL   DE   PORTO
 VELHO aprovou, e eu, Vereador FRANCISCO GEDEÃO BESSA
 HOLANDA  DE  NEGREIROS,  Presidente  da  Câmara  Municipal,
@@ -44,8 +43,7 @@ Federal   nº   11.340/2006   (Lei   Maria   da   Penha),   terá   direito   à
 preferência imediata para:
 I–Matrícula;
 II–Transferência de matrícula;
-–
-III    Rematrícula de seus filhos ou de crianças e adolescentes sob sua
+III – Rematrícula de seus filhos ou de crianças e adolescentes sob sua
 guarda definitiva ou provisória nas escolas da Rede Pública de Ensino
 do Município.
 Art.  2º  Para  garantir  o  direito  de  preferência  previsto  nesta  Lei,
@@ -58,10 +56,8 @@ b) Serviços de Assistência Social;
 c) Serviços de Saúde;
 d) Centro de Referência de Atendimento à Mulher;
 e) Defensoria Pública ou Ministério Público;
-–
-IV    Laudo médico ou psicológico;
-–
-V    Outros documentos que comprovem a situação de violência.
+IV – Laudo médico ou psicológico;
+V – Outros documentos que comprovem a situação de violência.
 § 1º Os documentos e dados referentes ao direito concedido por esta
 Lei   serão   protegidos   e   mantidos   sob   sigilo   pela   escola,   sendo
 acessíveis apenas ao corpo diretivo e à equipe pedagógica estritamente
@@ -75,12 +71,9 @@ diferenciado à mulher vítima de violência doméstica ou aos filhos e
 crianças sob sua guarda matriculados em razão deste direito.
 Parágrafo  único.  Constitui infração  administrativa  a  violação  deste
 dispositivo, sujeitando o estabelecimento de ensino a:
-–
-I    Advertência;
-–
-II    Multa de 1 (um) a 5 (cinco) salários mínimos;
-–
-III     Em  caso  de  reincidência,  comunicação  ao  Ministério  Público
+I – Advertência;
+II – Multa de 1 (um) a 5 (cinco) salários mínimos;
+III –  Em  caso  de  reincidência,  comunicação  ao  Ministério  Público
 para as providências cabíveis.
 Art.  4º  O  Executivo  regulamentará  esta  Lei  em  todos  os  aspectos
 necessários para a sua efetiva aplicação.

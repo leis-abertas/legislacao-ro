@@ -9,10 +9,10 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "F863EA60"
@@ -58,15 +58,12 @@ logradouros  públicos  dotados  de  meio-fio  e  pavimentação  são
 obrigados a pavimentar os passeios com, no  mínimo, 1,80m (um
 metro e oitenta centímetros) de largura contados a partir do meio-
 fio, devendo:
-–
-I    ser executada a faixa de serviço com largura mínima de 0,60m
+I – ser executada a faixa de serviço com largura mínima de 0,60m
 (sessenta  centímetros),  composta  por  solo  natural,  gramado,  piso
 drenante, seixo ou brita, destinada à drenagem;
-–
-II    ser executada faixa livre de circulação com largura mínima de
+II – ser executada faixa livre de circulação com largura mínima de
 1,20m (um metro e vinte centímetros), com material antiderrapante;
-–
-III     nas  edificações  comerciais,  será  obrigatória  a  instalação  de
+III –  nas  edificações  comerciais,  será  obrigatória  a  instalação  de
 piso tátil.”
 “§ 1º. A exigência de piso tátil prevista no inciso III deste artigo será
 obrigatória  apenas  para  construções  novas  de  natureza  comercial
@@ -77,8 +74,7 @@ exigida para as obras de regularização de edificações já existentes.”
 Art. 4º. O inciso II do art. 33 da Lei Municipal nº 784/2007 passa a
 vigorar com a seguinte redação:
 "Art. 33. (...)
-–
-II    nas zonas residenciais, os passeios terão largura mínima de 2,00m
+II – nas zonas residenciais, os passeios terão largura mínima de 2,00m
 (dois metros), observada a divisão em faixa de serviço, com largura
 mínima de 0,60m (sessenta centímetros), e faixa livre de circulação,
 com  largura  mínima  de  1,40m  (um  metro  e  quarenta  centímetros),
@@ -89,11 +85,9 @@ seguinte redação:
 sobre muros que tenham altura superior a 2,30m (dois metros e trinta
 centímetros),  tais  como  cacos  de  vidro  e  concertinas,  observadas  as
 seguintes condições:
-–
-I    os dispositivos não poderão, em nenhuma hipótese, avançar sobre
+I – os dispositivos não poderão, em nenhuma hipótese, avançar sobre
 o passeio público ou sobre a via pública;
-–
-II    a instalação de cercas energizadas observará, cumulativamente, as
+II – a instalação de cercas energizadas observará, cumulativamente, as
 disposições da Seção VI do Capítulo V desta Lei."
 Art. 6º.  O art. 105  da Lei Municipal nº 784/2007 passam a vigorar
 com a seguinte redação:

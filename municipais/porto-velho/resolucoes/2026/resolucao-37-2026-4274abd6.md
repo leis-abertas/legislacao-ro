@@ -9,15 +9,15 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "4274ABD6"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # RESOLUÇÃO Nº37/2026/CME-GAB
 
@@ -51,8 +51,7 @@ Ano/Data de Inauguração: 05/01/2026
 INEP: 11051299
 Endereço: Rua Ameixa, nº 968. Bairro: Cohab, CEP.: 76.808-300
 E-mail: cantinhodeanjos1@hotmail
-–
-Etapa de ensino: Educação Infantil    Creche e Pré-Escola.
+Etapa de ensino: Educação Infantil – Creche e Pré-Escola.
 Horário de Funcionamento: Turno matutino, vespertino e Integral
 II. HISTÓRICO
 A mantenedora Solicitante cadastrada no CNPJ sobre o nome C. A. C.
@@ -64,8 +63,7 @@ A  instituição,  conforme  informado  no  Projeto  Político  Pedagógico
 proprietária Cleisiane Arruda Castro Ribeiro, que ao longo dos anos
 vinha  idealizando  a  sua  expansão,  até  que  em  2025  inaugurou  a
 Unidade II, que está localizada na Rua Ameixa, nº 968, Bairro: Cohab
-–
-Porto Velho (RO).
+– Porto Velho (RO).
 III. ANÁLISE
 A Reorganização Escolar é o procedimento necessário à alteração de
 funcionamento  do  estabelecimento  de  ensino,  antes  Autorizado  ou
@@ -74,8 +72,7 @@ naturezas, regulamentado pelo Art. 22 da Resolução nº 18/CME/2023.
 Após   conferência,   foram   identificadas   nos   autos   as   seguintes
 documentações:
 1. Ofício n.º 04/2026 (0795541);
-–
-2.  Certidão  de  antecedentes  criminais  da  Diretora      expedida  em
+2.  Certidão  de  antecedentes  criminais  da  Diretora  –  expedida  em
 25/05/2026 - válido por 90 dias (0740568);
 3.Comprovante   dos   documentos   da   pedagoga   responsável   pelo
 processo educacional da instituição (0740593);
@@ -96,8 +93,7 @@ Após análise dos documentos de caráter administrativo verificou-se:
 1. Alvará de Saúde da Vigilância Sanitária (0740611), encontra-se em
 validade  e  declara  que  a  instituição  está  apta  ao  funcionamento,
 mantendo as boas condições sanitárias do estabelecimento;
-–
-2. CNPJ    No documento foi identificado o nome empresarial C. A. C.
+2. CNPJ – No documento foi identificado o nome empresarial C. A. C.
 Ribeiro  Educação  Infantil  LTDA,  não  constando  o  nome  fantasia
 ―Creche  Cantinho  dos  Anjos‖,  portanto,  a  mantenedora  necessita
 proceder  a  inclusão  no  nome  fantasia  para  fazer  uso  frente  aos
@@ -112,8 +108,7 @@ pedagógica licenciada em pedagogia; 1 (uma) auxiliar administrativa
 bacharel em psicologia; 1 (uma) zeladora) e 1 (merendeira) com nível
 médio.
 Ressalta-se que, nos termos do Art. 64 da Lei de Diretrizes e Bases da
-—
-Educação  Nacional  (LDBEN        Lei  nº  9.394/96),  a  formação  de
+Educação  Nacional  (LDBEN  —  Lei  nº  9.394/96),  a  formação  de
 profissionais  para  atuar  na  administração,  planejamento,  inspeção,
 supervisão e orientação educacional da educação básica deve ocorrer
 em cursos de graduação em Pedagogia ou em nível de pós-graduação.
@@ -258,8 +253,7 @@ FRANCISCA DAS CHAGAS HOLANDA XAVIER
 Conselheira Relatora
 VI.  DECISÃO  DA  CÂMARA  DE  ACOMPANHAMENTO  DA
 EDUCAÇÃO INFANTIL- CAEI
-–
-A Câmara de Acompanhamento da Educação Infantil    CAEI, face ao
+A Câmara de Acompanhamento da Educação Infantil – CAEI, face ao
 exposto  pela  Conselheira  Relatora,  APROVA  por  unanimidade  o
 presente Parecer.
 Porto Velho, 24 de setembro de 2026.

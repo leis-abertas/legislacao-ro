@@ -4,20 +4,20 @@ uf: "RO"
 municipio: "MONTE NEGRO"
 tipo: "Resolução"
 numero: "27"
-data: ""
+data: 2026-10-13
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "8F1AFA04"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # RESOLUÇÃO Nº27/2026
 
@@ -26,12 +26,10 @@ Dispõe  sobre  atualização,  consolidação,  composição
 e funcionamento do Comitê de Gestão Colegiada da
 Rede  de  Cuidado  e  Proteção  Social  das  Crianças  e
 dos   Adolescentes   Vítimas   ou   Testemunhas   de
-–
-Violência do Município de Monte Negro    RO, e dá
+Violência do Município de Monte Negro – RO, e dá
 outras providências.
 O CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E
-–                        –
-DO ADOLESCENTE    CMDCA DE MONTE NEGRO    RO, no
+DO ADOLESCENTE – CMDCA DE MONTE NEGRO – RO, no
 uso de suas atribuições legais, especialmente aquelas previstas na Lei
 Municipal nº 403/GAB/PMMN/2011 e suas alterações, em especial o
 art. 7º, inciso XVIII, que lhe confere competência para regulamentar
@@ -43,8 +41,7 @@ e  do  Estado  assegurar  à  criança  e  ao  adolescente,  com  absoluta
 prioridade, os direitos fundamentais e colocá-los a salvo de toda forma
 de  negligência,  discriminação,  exploração,  violência,  crueldade  e
 opressão;
-–
-CONSIDERANDO a Lei Federal nº 8.069, de 13 de julho de 1990
+CONSIDERANDO a Lei Federal nº 8.069, de 13 de julho de 1990 –
 Estatuto  da  Criança  e  do  Adolescente,  que  dispõe  sobre  a  proteção
 integral à criança e ao adolescente;
 CONSIDERANDO a Lei Federal nº 13.431, de 4 de abril de 2017,
@@ -70,8 +67,7 @@ municipal de promoção, proteção e defesa dos direitos da criança e do
 adolescente;
 CONSIDERANDO   a   necessidade   de   fortalecer   a   articulação
 intersetorial da Rede de Cuidado e Proteção Social do Município de
-–
-Monte   Negro        RO,   aperfeiçoar   os   fluxos   de   atendimento   e
+Monte   Negro  –   RO,   aperfeiçoar   os   fluxos   de   atendimento   e
 estabelecer responsabilidades e atribuições de forma integrada entre os
 órgãos e serviços que compõem o Sistema de Garantia de Direitos;
 CONSIDERANDO   a   necessidade   de   atualizar   e   consolidar   as
@@ -83,17 +79,14 @@ CONSIDERANDO a necessidade de assegurar a participação efetiva
 dos órgãos de Segurança Pública na articulação da rede de proteção,
 especialmente da Polícia Civil e da Polícia Militar;
 CONSIDERANDO a deliberação do Plenário do Conselho Municipal
-–
-dos Direitos da Criança e do Adolescente    CMDCA, aprovada pelo
+dos Direitos da Criança e do Adolescente – CMDCA, aprovada pelo
 quórum mínimo de 2/3 (dois terços) de seus membros;
 RESOLVE:
 CAPÍTULO I
 DA INSTITUIÇÃO E FINALIDADE
 Art.  1º  Fica  atualizado  e  consolidado,  no  âmbito  do  Conselho
-–
-Municipal dos  Direitos da  Criança  e  do  Adolescente     CMDCA de
-–
-Monte  Negro     RO,  o  Comitê  de  Gestão  Colegiada  da  Rede  de
+Municipal dos  Direitos da  Criança  e  do  Adolescente –  CMDCA de
+Monte  Negro –  RO,  o  Comitê  de  Gestão  Colegiada  da  Rede  de
 Cuidado  e  Proteção  Social  das  Crianças  e  dos  Adolescentes
 Vítimas   ou   Testemunhas   de   Violência,   doravante   denominado
 Comitê.
@@ -113,28 +106,19 @@ DA COMPOSIÇÃO
 Art.  3º  O  Comitê  será  composto  por  representantes  titulares  e
 respectivos   suplentes   dos   seguintes   órgãos,   políticas   públicas   e
 instituições:
-–                        –
-Conselho  Municipal  dos  Direitos  da  Criança  e  do  Adolescente
+–  Conselho  Municipal  dos  Direitos  da  Criança  e  do  Adolescente –
 CMDCA;
-–                        –
-Secretaria  Municipal  de  Gestão  em  Desenvolvimento  Social
+–  Secretaria  Municipal  de  Gestão  em  Desenvolvimento  Social  –
 SEMDES;
-–                        –
-Secretaria Municipal de Gestão em Educação    SEMED;
-–
-Secretaria  Municipal  de  Gestão  em  Saúde  Pública  e  Saneamento
-–
-Básico    SEMUSA;
-–
-Conselho Tutelar do Município de Monte Negro;
-–
-Polícia Civil do Estado de Rondônia, por meio da unidade policial
+– Secretaria Municipal de Gestão em Educação – SEMED;
+–  Secretaria  Municipal  de  Gestão  em  Saúde  Pública  e  Saneamento
+Básico – SEMUSA;
+– Conselho Tutelar do Município de Monte Negro;
+– Polícia Civil do Estado de Rondônia, por meio da unidade policial
 com atuação no Município;
-–
-Polícia Militar do Estado de Rondônia, por meio da unidade policial
+– Polícia Militar do Estado de Rondônia, por meio da unidade policial
 responsável pelo atendimento no Município;
-–
-representantes de organizações da sociedade civil com atuação na
+–  representantes de organizações da sociedade civil com atuação na
 promoção, proteção e defesa dos direitos de crianças e adolescentes,
 observadas as condições de participação e representatividade previstas
 na legislação e nas normativas do CONANDA.
@@ -162,90 +146,66 @@ Proteção Social e as orientações estabelecidas pelo CONANDA.
 CAPÍTULO III
 DAS COMPETÊNCIAS
 Art. 4º Compete ao Comitê:
-–
-articular, mobilizar, planejar, acompanhar e avaliar as ações da Rede
+– articular, mobilizar, planejar, acompanhar e avaliar as ações da Rede
 de Cuidado e Proteção Social das crianças e dos adolescentes vítimas
 ou testemunhas de violência;
-–
-promover  a  articulação  e  integração  entre  os  órgãos,  serviços  e
+–  promover  a  articulação  e  integração  entre  os  órgãos,  serviços  e
 instituições que compõem a rede municipal;
 
-–
-elaborar, revisar, acompanhar e propor o aprimoramento dos fluxos
+– elaborar, revisar, acompanhar e propor o aprimoramento dos fluxos
 de atendimento às crianças e aos adolescentes vítimas ou testemunhas
 de violência;
-–
-contribuir  para  a  definição  das  responsabilidades  dos  órgãos,
+–  contribuir  para  a  definição  das  responsabilidades  dos  órgãos,
 serviços e instituições nos fluxos de atendimento;
-–
-identificar   dificuldades,   lacunas,   sobreposições   e   fragilidades
+–   identificar   dificuldades,   lacunas,   sobreposições   e   fragilidades
 existentes   na   rede   de   atendimento   e   propor   medidas   para   seu
 enfrentamento;
-–
-promover  a  integração  entre  as  políticas  públicas  de  Assistência
+–  promover  a  integração  entre  as  políticas  públicas  de  Assistência
 Social, Saúde, Educação e Segurança Pública, bem como os demais
 órgãos e instituições integrantes do Sistema de Garantia de Direitos;
-–
-contribuir  para  a  prevenção  da  revitimização  e  para  a  adoção  de
+–  contribuir  para  a  prevenção  da  revitimização  e  para  a  adoção  de
 práticas que evitem a repetição desnecessária de relatos da criança ou
 do adolescente;
-–
-promover e apoiar ações de formação, capacitação e sensibilização
+– promover e apoiar ações de formação, capacitação e sensibilização
 dos profissionais integrantes da Rede de Cuidado e Proteção Social;
-–
-acompanhar   a   implementação   e   o   funcionamento   dos   fluxos
+–   acompanhar   a   implementação   e   o   funcionamento   dos   fluxos
 relacionados  à  escuta  especializada  e  aos  demais  procedimentos
 previstos na legislação;
-–
-estimular o compartilhamento responsável de informações entre os
+– estimular o compartilhamento responsável de informações entre os
 integrantes  da  rede,  observados  o  sigilo  profissional,  a  proteção  da
 intimidade, a finalidade do atendimento e a legislação aplicável;
-–
-elaborar, revisar e propor ao CMDCA a aprovação de protocolos,
+– elaborar, revisar e propor ao CMDCA a aprovação de protocolos,
 fluxos e demais  instrumentos necessários à qualificação  da Rede de
 Cuidado e Proteção Social;
-–
-acompanhar  e  avaliar  a  implementação  dos  protocolos  e  fluxos
+–  acompanhar  e  avaliar  a  implementação  dos  protocolos  e  fluxos
 estabelecidos para o atendimento  de crianças e adolescentes vítimas
 ou testemunhas de violência;
-–
-promover  o  levantamento  e  a  análise  das  necessidades  da  rede
+–  promover  o  levantamento  e  a  análise  das  necessidades  da  rede
 municipal relacionadas à prevenção  e ao  atendimento  das diferentes
 formas de violência contra crianças e adolescentes;
-–
-propor ao CMDCA medidas destinadas ao fortalecimento da política
+– propor ao CMDCA medidas destinadas ao fortalecimento da política
 municipal de promoção, proteção e defesa dos direitos de crianças e
 adolescentes vítimas ou testemunhas de violência;
-–
-articular-se  com  os  demais  órgãos  integrantes  do  Sistema  de
+–  articular-se  com  os  demais  órgãos  integrantes  do  Sistema  de
 Garantia    de    Direitos,    respeitadas    as    competências    legais    e
 institucionais de cada um;
-–
-contribuir  para  a  construção  e  implementação  de  estratégias  de
+–  contribuir  para  a  construção  e  implementação  de  estratégias  de
 prevenção das violências contra crianças e adolescentes;
-–
-acompanhar a execução das ações pactuadas no âmbito do Comitê e
+– acompanhar a execução das ações pactuadas no âmbito do Comitê e
 avaliar periodicamente seus resultados;
-–
-exercer   outras   atribuições   compatíveis   com   sua   finalidade   e
+–   exercer   outras   atribuições   compatíveis   com   sua   finalidade   e
 previstas na legislação vigente.
 CAPÍTULO IV
 DA ARTICULAÇÃO E DOS INSTRUMENTOS DA REDE
 Art. 5º O Comitê poderá elaborar, revisar e acompanhar instrumentos
 destinados à organização e ao fortalecimento da Rede de Cuidado e
 Proteção Social, especialmente:
-–
-fluxogramas de atendimento;
-–
-protocolos unificados;
-–
-planos de ação;
-–
-orientações técnicas;
-–
-instrumentos de monitoramento e avaliação;
-–
-propostas de capacitação e formação continuada.
+– fluxogramas de atendimento;
+– protocolos unificados;
+– planos de ação;
+– orientações técnicas;
+– instrumentos de monitoramento e avaliação;
+– propostas de capacitação e formação continuada.
 §  1º  Os  instrumentos  elaborados  pelo  Comitê  deverão  respeitar  as
 competências   legais   e   institucionais   de   cada   órgão   ou   serviço
 integrante da rede.
@@ -277,20 +237,14 @@ para as providências cabíveis.
 Art. 8º O Comitê escolherá, entre seus membros, um Coordenador e
 um Vice-Coordenador.
 § 1º Compete ao Coordenador:
-–
-convocar e presidir as reuniões do Comitê;
-–
-organizar a pauta das reuniões;
-–
-promover a articulação entre os integrantes;
-–
-acompanhar  o  cumprimento  dos  encaminhamentos  definidos  pelo
+– convocar e presidir as reuniões do Comitê;
+– organizar a pauta das reuniões;
+– promover a articulação entre os integrantes;
+–  acompanhar  o  cumprimento  dos  encaminhamentos  definidos  pelo
 Comitê;
-–
-representar  o  Comitê  perante  o  CMDCA  e  demais  órgãos  e
+–  representar  o  Comitê  perante  o  CMDCA  e  demais  órgãos  e
 instituições, quando necessário;
-–
-exercer outras atribuições compatíveis com a função.
+– exercer outras atribuições compatíveis com a função.
 §   2º   O   Vice-Coordenador   substituirá   o   Coordenador   em   suas
 ausências ou impedimentos.
 Art. 9º O Comitê poderá constituir grupos de trabalho temporários ou
@@ -317,8 +271,7 @@ dados e à garantia dos direitos da criança e do adolescente.
 CAPÍTULO VII
 DA RELAÇÃO COM O CMDCA
 Art.  11.  O  Comitê  funcionará  em  articulação  permanente  com  o
-–
-Conselho  Municipal  dos  Direitos  da  Criança  e  do  Adolescente
+Conselho  Municipal  dos  Direitos  da  Criança  e  do  Adolescente  –
 CMDCA,  ao  qual  deverá  apresentar  informações  sobre  suas  ações,
 necessidades e propostas relacionadas à política municipal de proteção
 de crianças e adolescentes vítimas ou testemunhas de violência.
@@ -346,13 +299,11 @@ regulamentar integralmente a instituição, composição, competências e
 funcionamento do Comitê de Gestão Colegiada da Rede de Cuidado e
 
 Proteção   Social   das   Crianças   e   dos   Adolescentes   Vítimas   ou
-–
-Testemunhas de Violência do Município de Monte Negro    RO.
+Testemunhas de Violência do Município de Monte Negro – RO.
 Art. 17. Esta Resolução entra em vigor na data de sua publicação.
 Monte Negro/RO, 13 de outubro de 2026.
 FAEDRA PROÊZA DE PAULA
 Presidente  do  Conselho  Municipal  dos  Direitos  da  Criança  e  do
-–
-Adolescente    CMDCA Decreto Nº 4675, de 21 De Julho de 2026
+Adolescente – CMDCA Decreto Nº 4675, de 21 De Julho de 2026
 Publicado por:
 Schirle Mariani Marques
