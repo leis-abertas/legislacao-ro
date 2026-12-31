@@ -4,28 +4,27 @@ uf: "RO"
 municipio: "NOVA MAMORÉ"
 tipo: "Resolução"
 numero: "034"
-data: ""
+data: 2026-10-08
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "5F9E5DC9"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # RESOLUÇÃO Nº 034/CMS/NM/2026
 
 RESOLUÇÃO Nº 034/CMS/NM/2026
 RESOLUÇÃO Nº 034/CMS/NM/2026
 Nova Mamoré-RO, 08 de outubro de 2026.
-―Dispõe sobre a aprovação do Ofício nº 196/SEMUSA/2026, referente a aprovação do Relatório do 2º Quadrimestre de 2026, quanto
-aos relatórios financeiros e operacionais da Secretaria Municipal
+―Dispõe sobre a aprovação do Ofício nº 196/SEMUSA/2026, referente a aprovação do Relatório do 2º Quadrimestre de 2026, quanto aos relatórios financeiros e operacionais da Secretaria Municipal
 de Saúde‖.
 O Conselho Municipal de Saúde do Município  de Nova Mamoré, Estado  de Rondônia, instituído  pela Lei Municipal nº 659-GP/2008, alterada pela Lei Municipal nº 900-GP/20212, e tendo como base  suas
 competências Constitucionais através da Lei Orgânica do Município e Lei Federal nº 8.080/1990 e Lei Federal nº 8.142/1990, Resolução nº 453/CNS/2012, como também suas competências atribuídas no Regimento
@@ -252,8 +251,7 @@ Visita Domiciliar                        69.658
 Atendimento Individual                        39.077
 Procedimento                        69.446
 Atendimento Odontológico                        1.079
-–
-Fonte: Sistema de informação em Saúde para a Atenção Básica    SISAB
+Fonte: Sistema de informação em Saúde para a Atenção Básica – SISAB
 4.2. Produção de Urgência e Emergência por Grupo de Procedimentos
 Caráter de atendimento: Urgência
 Sistema de Informações Ambulatoriais                        Sistema de Informacões Hospitalares
@@ -409,8 +407,7 @@ Os dados apresentados como intermediados por outra entidade, é referente a cont
 de nível médio são a maioria na contratação desta gestão com percentual de 46%, entre os contratados pela empresa terceirizada os profissionais de nível médio são os maiores contratados com o total de 81
 profissionais, seguidos de enfermeiros com o total de 43 profissionais.
 Postos de trabalho ocupados, por Contrato Temporário e Cargos em Comissão, mostrou-se Contratos temporários e cargos em comissão o total de 19 servidores.
-–
-7. PROGRAMAÇÃO ANUAL DE SAÚDE    PAS
+7. PROGRAMAÇÃO ANUAL DE SAÚDE – PAS
 7.1. Diretrizes, objetivos, metas e indicadores
 DIRETRIZ Nº 1 - GARANTIA DE ACESSO A SERVIÇOS DE QUALIDADE MEDIANTE APRIMORAMENTO DA POLÍTICA DE ATENÇÃO BÁSICA.
 OBJETIVO Nº 1 .1 - CONTRATAÇÃO DE SERVIÇO DE TERCEIRIZAÇÃO A FIM PROMOVE MELHORIAS NA QUALIDADE DA PRESTAÇÃO DE SERVIÇO, REDUZINDO BARREIRAS DE ACESSO A DISTINTOS NÍVEIS DE ATENÇÃO E INTEGRANDO AÇÕES E SERVIÇOS EM UM
@@ -1592,8 +1589,7 @@ No período analisado, observam-se avanços na oferta e na organização dos ser
 serviços de saúde.
 Art. 2º - Esta Resolução entra em vigor na data de sua publicação.
 ANTÔNIO HENRIQUE DOS SANTOS
-–
-Presidente do CMS    Nova Mamoré-RO
+Presidente do CMS – Nova Mamoré-RO
 Biênio 2026/2028
 ARILDO MOREIRA
 Secretário Municipal de Saúde

@@ -4,20 +4,20 @@ uf: "RO"
 municipio: "BURITIS"
 tipo: "Lei Ordinária"
 numero: "2372"
-data: ""
+data: 2026-10-13
 ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "6e4f6233bbb4f2b53371a3ed1a89e9c1dc9e6ecbcd08adc4979f18a6d3dd3c58"
-sha256_texto_pdf: "57f47be03c572ea24cd2ac52666e01e5267a8ca14953637c75b46624c9875a07"
+sha256_texto_pdf: "d686f2a4d6adac9f988a7a1b4b57decc629e791d0ce7c9b1a6e2f7a73e18b0d6"
 publicacao: "Diário Oficial de 15/10/2026"
 data_publicacao: 2026-10-15
 codigo_identificador: "64C80FBD"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=269&i=publicado_116172_2026-10-14_dba3624201051063de23d63a79d638b5.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # LEI Nº 2372/2026
 
@@ -33,28 +33,23 @@ LEI
 Art.  1º  Fica  o  Poder  Executivo  Municipal  autorizado  a  alterar  a
 destinação da Emenda Impositiva nº 004/2025, no valor total de R$
 6.000,00 (seis mil reais), originalmente destinada da seguinte forma:
-–
-I    R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
-–
-Administração para repasse financeiro à ADAMUB    Associação das
+I – R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
+Administração para repasse financeiro à ADAMUB – Associação das
 Mulheres de Buritis, para aquisição de móveis;
-–
-II    R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
+II – R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
 Administração  para  repasse  financeiro  à  CMEC,  para  aluguel  de
 tendas, mesas, cadeiras e som.
 Art.  2º  Em  razão  da  alteração  promovida  por  esta  Lei,  a  Emenda
 Impositiva  nº  004/2025  passa  a  vigorar  com  a  seguinte  destinação,
 conforme especificações constantes do Anexo Único desta Lei:
-–
-I    R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
+I – R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
 Administração para repasse financeiro à EVA - Associação Feminina
 EVA,  inscrita  no  CNPJ  nº  49.970.540/0001-36,  para  aquisição  de
 móveis, mesas, cadeiras, materiais de consumo, brindes e premiações,
 bem  como  para  custeio  de  serviços  de  sonorização,  cerimonial,
 materiais gráficos e aquisição de equipamentos de som destinados às
 atividades e eventos da associação;
-–
-II    R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
+II – R$ 3.000,00 (três mil reais), destinados à Secretaria Municipal de
 Administração   para   repasse   financeiro   à   ACIB   -   Associação
 Comercial    e    Industrial    de    Buritis,    inscrita    no    CNPJ    nº
 02.484.138/0001-39,   para   realização   do   Festival   da   Primavera,
@@ -70,8 +65,7 @@ conta   das   dotações   orçamentárias   próprias,   mediante   anulação,
 remanejamento   e   suplementação   das   dotações   correspondentes,
 observada a legislação vigente.
 Art. 4º Fica alterada a Lei Municipal nº 2.274, de 23 de dezembro de
-–
-2025,  Lei  Orçamentária  Anual      LOA  do  exercício  financeiro  de
+2025,  Lei  Orçamentária  Anual  –  LOA  do  exercício  financeiro  de
 2026, no que se refere à Emenda Impositiva nº 004/2025.
 Art.  5º  Fica  o  Poder  Executivo Municipal  autorizado  a  criar  fichas
 orçamentárias,  promover  remanejamentos  e  realizar  suplementações
