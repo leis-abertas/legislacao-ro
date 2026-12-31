@@ -9,10 +9,10 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "3515A8AE"
@@ -25,8 +25,7 @@ baixado_em: 2026-12-31
 # LEI Nº 3.491 DE 31 DE JULHO DE 2026.
 
 LEI Nº 3.491 DE 31 DE JULHO DE 2026.
-“Dispõe sobre o prazo máximo para
-a realização de
+“Dispõe sobre o prazo máximo para a realização de
 consultas e exames médicos na rede pública de saúde
 do  Município  de  Porto  Velho  para  pacientes  com
 idade  igual  ou  superior  a  60  anos,  e  dá  outras
@@ -52,17 +51,13 @@ e  demandar  prazo  superior  àquele  estabelecido  no  caput,  o  prazo
 máximo para sua realização poderá ser estendido para até 15 (quinze)
 dias úteis.
 Art. 2º A Secretaria Municipal de Saúde será responsável por:
-–
-I     Implementar mecanismos de gestão necessários ao cumprimento
+I – Implementar mecanismos de gestão necessários ao cumprimento
 dos prazos estabelecidos nesta Lei;
-–
-II      Garantir  triagem  prioritária  para  pessoas  idosas  em  todas  as
+II  –  Garantir  triagem  prioritária  para  pessoas  idosas  em  todas  as
 unidades de saúde do Município;
-–
-III      Promover  ampla  divulgação  sobre  o  direito  ao  atendimento
+III  –  Promover  ampla  divulgação  sobre  o  direito  ao  atendimento
 prioritário instituído por esta Lei;
-–
-IV     Fiscalizar  o  cumprimento  desta  Lei,  por  meio  de  seus  órgãos
+IV –  Fiscalizar  o  cumprimento  desta  Lei,  por  meio  de  seus  órgãos
 competentes.
 Art. 3º As despesas decorrentes da execução desta Lei correrão por
 conta     das     dotações     orçamentárias     próprias,     podendo     ser

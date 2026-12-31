@@ -9,10 +9,10 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "CBFED5C4"
@@ -34,23 +34,18 @@ CONSIDERAÇÕES INICIAIS
 Art. 01. As disponibilidades financeiras da Tesouraria Geral do Município de Guajará-Mirim e dos Fundos Municipais deverão observar o Princípio
 de Unidade de Tesouraria, nos termos do art. 56 da Lei Federal nº 4.320, de 17 de março de 1964, com o objetivo de otimizar o fluxo de caixa do
 Município para o cumprimento das obrigações legais e constitucionais como sendo:
-•
-Unidade de Tesouraria: todas as receitas arrecadadas devem ser reunidas em um único fundo ou conta, não podendo ser mantidas em caixas
+• Unidade de Tesouraria: todas as receitas arrecadadas devem ser reunidas em um único fundo ou conta, não podendo ser mantidas em caixas
 separados ou "especiais",
-•
-Função: O objetivo é garantir o controle centralizado dos recursos financeiros do ente público. Abrangência: Esta regra se aplica a todos os níveis
+• Função: O objetivo é garantir o controle centralizado dos recursos financeiros do ente público. Abrangência: Esta regra se aplica a todos os níveis
 de governo (União, Estados, Municípios e Distrito Federal).
 Parágrafo único. As disponibilidades financeiras dos recursos próprios serão enviadas a tesouraria do executivo municipal, devendo a entidade
 enviar o saldo existente em 28/12/2026 já descontados os valores dos empenhos que serão inscritos em restos a pagar, mas serão consideradas para
 fins de limites para inscrição de restos a pagar os valores consolidados em sua respectiva fonte de recurso.
 Art. 02. Os dirigentes dos Fundos Municipais e Conselhos Municipais deverão:
-• manter controles das disponibilidades e cronogramas de pagamentos observando as fontes de
-recursos orçamentários e financeiros.
-• manter contabilização das contas contábeis visando estabelecer conferência com os saldos de disponibilidades financeiras informadas
-pelos extratos
+• manter controles das disponibilidades e cronogramas de pagamentos observando as fontes de recursos orçamentários e financeiros.
+• manter contabilização das contas contábeis visando estabelecer conferência com os saldos de disponibilidades financeiras informadas pelos extratos
 bancários.
-• manter conciliação dos dados informados no demonstrativo
-mensal de disponibilidades financeiras e cronograma de pagamentos de acordo com as
+• manter conciliação dos dados informados no demonstrativo mensal de disponibilidades financeiras e cronograma de pagamentos de acordo com as
 informações disponibilizadas no Sistema utilizado pelo Município.
 Parágrafo único. Os Conselhos Municipais deverão reunir-se até o dia 31 de janeiro de 2027 e emitir parecer sobre os recursos que estão sob sua
 jurisdição, em especial o Conselho do FUNDEB, que deverá emitir parecer sobre as contas de 2026.
@@ -161,8 +156,7 @@ do Poder Executivo Municipal.
 Art. 25. Os seguintes órgãos e servidores são responsáveis pelo cumprimento de todas as normas estabelecidas no presente Decreto, na medida de
 suas competências:
 • Secretários Municipais; Ordenadores de despesa; Procurador (a) Geral do Município;
-• Controlador(a) Geral
-do Município; - Contabilidade Geral do Município, Coordenador de Planejamento; Departamento Financeiro.
+• Controlador(a) Geral do Município; - Contabilidade Geral do Município, Coordenador de Planejamento; Departamento Financeiro.
 Art. 26. Este Decreto entra em vigor na data de sua publicação para que surtam todos os seus efeitos jurídicos e legais e produzam os resultados de
 seu objeto.
 Palácio Pérola do Mamoré, 15 de outubro de 2026.

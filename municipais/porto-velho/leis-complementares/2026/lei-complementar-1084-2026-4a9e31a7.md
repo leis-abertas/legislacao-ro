@@ -9,10 +9,10 @@ ano: "2026"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "823e38f88d9573ffeb86dbd3186f8ec9b90a7f181569720322270d3c8af4aa2b"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "12dccef2b0613a443db1aa325431961d7728f9d4d2c65037e5de9792690e7eed"
-sha256_texto_pdf: "87cc10b1cffdfaaf043b580e1beb33020977cdcedb48f9d822098e5989ba60a1"
+sha256_texto_pdf: "1138093f232410d2b18b977ce4c8b78add15493a1f69eb912e149472d832aed2"
 publicacao: "Diário Oficial de 16/10/2026"
 data_publicacao: 2026-10-16
 codigo_identificador: "4A9E31A7"
@@ -28,11 +28,9 @@ LEI COMPLEMENTAR Nº 1.084, DE 15 DE OUTUBRO DE
 2026.
 Autoriza   e   disciplina   a   concessão   de   premiação
 pecuniária  no   âmbito   dos   certames   Institucionais
-“Prêmio  Servidor  de  Valor
--  Concurso  de  Boas
+“Prêmio  Servidor  de  Valor  -  Concurso  de  Boas
 Práticas dos Servidores Municipais de Porto Velho” e
-“Prêmio  Inova  Estágio  PVH
--  Concurso  de  Boas
+“Prêmio  Inova  Estágio  PVH  -  Concurso  de  Boas
 Práticas de Estágio na Prefeitura de Porto Velho”, e
 dá outras providências.
 O PREFEITO DO MUNICÍPIO DE PORTO VELHO usando da
@@ -47,12 +45,10 @@ couber, o disposto no art. 221, inciso I, da Lei Complementar nº 385,
 de  1º  de  julho  de  2010,  os  certames  institucionais  destinados  ao
 reconhecimento e incentivo às boas práticas, à inovação, à eficiência e
 à melhoria da gestão pública:
-o “Prêmio Servidor de Valor
-I  -                        -  Concurso  de  Boas  Práticas  dos
+I  - o “Prêmio Servidor de Valor  -  Concurso  de  Boas  Práticas  dos
 Servidores  Municipais  de  Porto  Velho”,  destinado  aos  servidores
 públicos municipais; e
-o “Prêmio Inova Estágio PVH
-II  -                        -  Concurso de  Boas  Práticas  de
+II  - o “Prêmio Inova Estágio PVH  -  Concurso de  Boas  Práticas  de
 Estágio  na  Prefeitura  de  Porto  Velho”,  destinado  aos  estagiários
 vinculados  ao  Sistema  de  Estágios  da  Prefeitura  do  Município  de
 Porto Velho.
