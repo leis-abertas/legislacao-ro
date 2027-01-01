@@ -24,8 +24,8 @@ baixado_em: 2026-12-31
 RESOLUÇÃO Nº 034/CMS/NM/2026
 RESOLUÇÃO Nº 034/CMS/NM/2026
 Nova Mamoré-RO, 08 de outubro de 2026.
-―Dispõe sobre a aprovação do Ofício nº 196/SEMUSA/2026, referente a aprovação do Relatório do 2º Quadrimestre de 2026, quanto aos relatórios financeiros e operacionais da Secretaria Municipal
-de Saúde‖.
+“Dispõe sobre a aprovação do Ofício nº 196/SEMUSA/2026, referente a aprovação do Relatório do 2º Quadrimestre de 2026, quanto aos relatórios financeiros e operacionais da Secretaria Municipal
+de Saúde”.
 O Conselho Municipal de Saúde do Município  de Nova Mamoré, Estado  de Rondônia, instituído  pela Lei Municipal nº 659-GP/2008, alterada pela Lei Municipal nº 900-GP/20212, e tendo como base  suas
 competências Constitucionais através da Lei Orgânica do Município e Lei Federal nº 8.080/1990 e Lei Federal nº 8.142/1990, Resolução nº 453/CNS/2012, como também suas competências atribuídas no Regimento
 Interno.

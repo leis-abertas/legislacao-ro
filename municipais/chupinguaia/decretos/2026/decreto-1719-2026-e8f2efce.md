@@ -36,7 +36,7 @@ CAZAROTTI, matricula 405719 para exercer atribuições inerentes a
 responsabilidade   de   FISCAL   DE   CONTRATO,   referente   ao
 Processo  Administrativo  nº  1634/2026,  cujo  o  objeto  é  a  futura  e
 eventual  contratação  de  empresa  especializada  para  prestação  de
-serviços de limpeza de forros, caixas d‘água, fossas sépticas e controle
+serviços de limpeza de forros, caixas d’água, fossas sépticas e controle
 de  pragas,  para  atender  as  necessidades  da  Secretaria  Municipal  de
 Assistência Social - SEMAS.
 Art.  2º  -  Este  Decreto  entra  em  vigor  na  data  de  sua  publicação,

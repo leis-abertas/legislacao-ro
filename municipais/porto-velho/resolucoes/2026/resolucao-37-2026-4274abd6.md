@@ -95,7 +95,7 @@ validade  e  declara  que  a  instituição  está  apta  ao  funcionamento,
 mantendo as boas condições sanitárias do estabelecimento;
 2. CNPJ – No documento foi identificado o nome empresarial C. A. C.
 Ribeiro  Educação  Infantil  LTDA,  não  constando  o  nome  fantasia
-―Creche  Cantinho  dos  Anjos‖,  portanto,  a  mantenedora  necessita
+“Creche  Cantinho  dos  Anjos”,  portanto,  a  mantenedora  necessita
 proceder  a  inclusão  no  nome  fantasia  para  fazer  uso  frente  aos
 documentos legais.
 Destaca-se  que  neste  Parecer  será  utilizado  o  nome  do  Mantenedor
@@ -209,7 +209,7 @@ referente  a  Reorganização  Escolar  para  instalação  ou  criação  de
 subsede,  nos  termos  do  §4º  do  Art.  22  da  Resolução  n.º  18/CME-
 2023,  observa-se  as  seguintes  inconsistências  que  necessitam  de
 ajustes:
-1. Incluir no CNPJ o nome fantasia ―Creche Cantinho dos Anjos‖
+1. Incluir no CNPJ o nome fantasia “Creche Cantinho dos Anjos”
 usado pela instituição, para fazer uso frente aos documentos legais;
 2.  Adequar  a  formação  o  quadro  de  pessoal  referente  a  gestora  da
 instituição  e  de  duas  profissionais  de  apoio,  conforme  tratado  no

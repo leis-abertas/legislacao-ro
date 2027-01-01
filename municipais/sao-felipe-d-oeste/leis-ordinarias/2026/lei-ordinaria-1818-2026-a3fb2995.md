@@ -24,11 +24,11 @@ baixado_em: 2026-12-31
 LEI Nº. 1818 DE 22 DE SETEMBRO DE 2026.
 
 Lei nº. 1818 de 22 de setembro de 2026.
-SÚMULA:  ―Dispõe  sobre  Crédito  Especial  por
+SÚMULA:  “Dispõe  sobre  Crédito  Especial  por
 Superávit  Financeiro  no  valor  de  R$  10.841,60  –
 FMS Estadual – Resolução nº 699/2025/SESAU-CIB
 - Aquisição de Medicamentos - SEMUSA e dá outras
-providências‖.
+providências”.
 O  Prefeito  do  Município  de  São  Felipe  D  ´Oeste/RO,  Sr.  Edson de
 Oliveira,  no  uso  das  atribuições  que  lhes  são  conferidas  pela  Lei
 Orgânica   Municipal,   que   a   Câmara   Municipal   aprovou   e   fica
@@ -55,10 +55,10 @@ bem como a LDO para o exercício orçamentário vigente, referente ao
 crédito anteriormente mencionado.
 Art.  4º  -  Esta  Lei  entrará  em  vigor  na  data  de  sua  publicação  e
 revogam-se as disposições em contrário.
-Gabinete do Prefeito do Município de São Felipe D‘Oeste-RO,  aos
+Gabinete do Prefeito do Município de São Felipe D’Oeste-RO,  aos
 Vinte e dois dias do mês de setembro do ano de dois mil e vinte e seis
 (22/09/2026).
 EDSON DE OLIVEIRA
-Prefeito de São Felipe d‘Oeste
+Prefeito de São Felipe d’Oeste
 Publicado por:
 Halefy Gustavo Ferreira Duarte

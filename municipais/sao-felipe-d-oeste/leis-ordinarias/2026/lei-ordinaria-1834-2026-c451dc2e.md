@@ -23,11 +23,11 @@ baixado_em: 2026-12-31
 
 LEI Nº. 1834 DE 14 DE OUTUBRO DE 2026.
 Lei nº. 1834 de 14 de outubro de 2026.
-SÚMULA:  ―Dispõe  sobre  Crédito  Especial  por
+SÚMULA:  “Dispõe  sobre  Crédito  Especial  por
 Excesso de  Arrecadação no valor de R$ 2.831,83 –
 Convênio   Estadual   nº   104/2026/PGE-SEDUC   –
 Aquisição   de   Playground  –   Escola   Geone   Silva
-Ferreira - SEMED e dá outras providências‖.
+Ferreira - SEMED e dá outras providências”.
 O  Prefeito  do  Município  de  São Felipe  D  ´Oeste/RO,  Sr.  Edson  de
 Oliveira,  no  uso  das  atribuições  que  lhes  são  conferidas  pela  Lei
 Orgânica   Municipal,   que   a   Câmara   Municipal   aprovou   e   fica
@@ -62,10 +62,10 @@ bem como a LDO para o exercício orçamentário vigente, referente ao
 crédito anteriormente mencionado.
 Art.  4º  -  Esta  Lei  entrará  em  vigor  na  data  de  sua  publicação  e
 revogam-se as disposições em contrário.
-Gabinete do Prefeito do Município de São Felipe D‘Oeste-RO,  aos
+Gabinete do Prefeito do Município de São Felipe D’Oeste-RO,  aos
 Quatorze dias do  mês de outubro  do  ano  de dois mil e  vinte e  seis
 (14/10/2026).
 EDSON DE OLIVEIRA
-Prefeito de São Felipe D‘Oeste
+Prefeito de São Felipe D’Oeste
 Publicado por:
 Halefy Gustavo Ferreira Duarte

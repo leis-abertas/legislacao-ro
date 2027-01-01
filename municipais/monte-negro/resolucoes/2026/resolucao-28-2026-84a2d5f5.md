@@ -26,11 +26,11 @@ CONSELHO  MUNICIPAL DOS  DIREITOS  DA CRIANÇA  E  DO
 ADOLESCENTE – CMDCA
 MUNICÍPIO DE MONTE NEGRO – RONDÔNIA
 RESOLUÇÃO Nº 28/CMDCA/2026
-Dispõe sobre a aprovação do documento ―Fluxos de
+Dispõe sobre a aprovação do documento “Fluxos de
 Atendimento  a  Crianças  e  Adolescentes  Vítimas  ou
 Testemunhas de Violência por Segmento do Sistema
 de Garantia dos Direitos da Criança e do Adolescente
-(SGDCA) do Município de Monte Negro/RO‖.
+(SGDCA) do Município de Monte Negro/RO”.
 O CONSELHO MUNICIPAL DOS DIREITOS DA CRIANÇA E DO
 ADOLESCENTE – CMDCA, do Município de Monte Negro, Estado
 de  Rondônia, no  uso  de  suas  atribuições  legais,  conferidas  pela Lei
@@ -54,10 +54,10 @@ CONSIDERANDO   a   deliberação   dos   membros   do   Conselho
 Municipal dos Direitos da Criança e do Adolescente – CMDCA, em
 reunião realizada no dia 13 de outubro de 2026;
 RESOLVE:
-Art. 1º Aprovar o documento denominado ―Fluxos de Atendimento a
+Art. 1º Aprovar o documento denominado “Fluxos de Atendimento a
 Crianças  e  Adolescentes  Vítimas  ou  Testemunhas  de  Violência  por
 Segmento  do  Sistema  de  Garantia  dos  Direitos  da  Criança  e  do
-Adolescente (SGDCA) do Município de Monte Negro/RO‖, destinado
+Adolescente (SGDCA) do Município de Monte Negro/RO”, destinado
 a    orientar    e    organizar    os    procedimentos    de    atendimento,
 encaminhamento e acompanhamento pela rede de proteção municipal.
 Art.  2º  O  documento  aprovado  tem  como  finalidade  promover  a
