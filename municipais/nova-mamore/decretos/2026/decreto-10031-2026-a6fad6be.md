@@ -23,9 +23,9 @@ baixado_em: 2026-12-31
 
 DECRETO Nº10031 -GP/2026.
 DECRETO Nº10031 -GP/2026. Em, 13 de outubro de 2026.
-―Dispõe   sobre   a   Concessão   da   Readaptação
+“Dispõe   sobre   a   Concessão   da   Readaptação
 Funcional   a   Servidora   APARECIDA   PEREIRA
-FARIAS‖.
+FARIAS”.
 O  PREFEITO  MUNICIPAL  DE  NOVA  MAMORÉ  Estado  de
 Rondônia, no uso das atribuições que lhes são conferidas por Lei,
 CONSIDERANDO  o  regime  jurídico  Art.  35,  da  Lei  Municipal nº
